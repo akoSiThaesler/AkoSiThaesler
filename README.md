@@ -1,40 +1,28 @@
-<a href="https://julianthaesler.com"><img alt="Julian Thäsler — software engineering and photography" src="assets/banner.svg" width="100%"></a>
+<a href="https://julianthaesler.com"><img src="assets/banner.jpg" width="100%" alt="Julian Thäsler: the name in tall red capitals across torn paper, above the snow-covered Wetterhorn under a deep blue sky"></a>
 
-Software engineering student and photographer in the Basel / Lörrach area. Computer Science (Cyber Security) at DHBW Lörrach, dual study.
+I photograph things that move, and I build the machinery that runs my own setup.
 
-<a href="https://julianthaesler.com/photography/herbstmesse-2026/"><img alt="Contact sheet: five frames from Herbstmesse 2026 and EHC Basel" src="assets/contact-sheet.svg" width="100%"></a>
+Software engineering student and photographer in the Basel / Lörrach area. I study Informatik, Cyber Security, at DHBW Lörrach as a dual student with Eschbach GmbH, the maker of Seqonis, and I work as a freelance software engineer at Runom GmbH.
 
-<img alt="PART 1 ENGINEERING" src="assets/bar-part1.svg" width="100%">
+<h3><a href="https://julianthaesler.com/#photography"><img src="assets/h-photography.jpg" width="100%" alt="Photography"></a></h3>
 
-Backend and platform work in C# / .NET and TypeScript: dual student at Eschbach GmbH (Seqonis), freelance at Runom GmbH. Second study thesis (Nov 2026): an audit-log store for a multi-tenant PostgreSQL platform.
+<p><a href="https://julianthaesler.com/photography/grindelwald-1/"><img src="assets/covers/01-grindelwald-1.webp" width="19.9%" alt="Grindelwald, issue 1"></a><a href="https://julianthaesler.com/photography/grindelwald-2/"><img src="assets/covers/02-grindelwald-2.webp" width="19.9%" alt="Grindelwald, issue 2"></a><a href="https://julianthaesler.com/photography/ehc-basel/"><img src="assets/covers/03-ehc-basel.webp" width="19.9%" alt="EHC Basel"></a><a href="https://julianthaesler.com/photography/japan/"><img src="assets/covers/04-japan.webp" width="19.9%" alt="Japan"></a><a href="https://julianthaesler.com/photography/herbstmesse-2026/"><img src="assets/covers/05-herbstmesse-2026.webp" width="19.9%" alt="Herbstmesse"></a><a href="https://julianthaesler.com/photography/herbstmesse-after-dark/"><img src="assets/covers/06-herbstmesse-after-dark.webp" width="19.9%" alt="Herbstmesse after dark"></a><a href="https://julianthaesler.com/photography/alps/"><img src="assets/covers/07-alps.webp" width="19.9%" alt="Alps"></a><a href="https://julianthaesler.com/photography/philippines/"><img src="assets/covers/08-philippines.webp" width="19.9%" alt="Philippines"></a><a href="https://julianthaesler.com/photography/porto/"><img src="assets/covers/09-porto.webp" width="19.9%" alt="Porto"></a><a href="https://julianthaesler.com/photography/prague/"><img src="assets/covers/10-prague.webp" width="19.9%" alt="Prague"></a></p>
 
-<img alt="PART 2 HOMELAB" src="assets/bar-part2.svg" width="100%">
+Nine series on [julianthaesler.com](https://julianthaesler.com/#series). Grindelwald is a magazine in two issues, [issue 1](https://julianthaesler.com/photography/grindelwald-1/) and [issue 2](https://julianthaesler.com/photography/grindelwald-2/). The others: [EHC Basel](https://julianthaesler.com/photography/ehc-basel/), [Japan](https://julianthaesler.com/photography/japan/), [Herbstmesse](https://julianthaesler.com/photography/herbstmesse-2026/), [Herbstmesse after dark](https://julianthaesler.com/photography/herbstmesse-after-dark/), the [Alps](https://julianthaesler.com/photography/alps/), the [Philippines](https://julianthaesler.com/photography/philippines/), [Porto](https://julianthaesler.com/photography/porto/) and [Prague](https://julianthaesler.com/photography/prague/).
 
-One Linux workstation turned self-hosted lab: Prometheus / Grafana / Loki telemetry, a self-hosted AI agent with scheduled jobs, auditd alerts, encrypted backups.
+<h3><a href="https://julianthaesler.com/lab/"><img src="assets/h-engineering.jpg" width="100%" alt="Engineering"></a></h3>
 
-<img alt="PART 3 PHOTOGRAPHY" src="assets/bar-part3.svg" width="100%">
+<p><a href="https://julianthaesler.com/lab/#orion"><img src="assets/lab/1-orion.webp" width="19.9%" alt="Orion, with Hermes"></a><a href="https://julianthaesler.com/lab/#explorer"><img src="assets/lab/2-explorer.webp" width="19.9%" alt="Orion Explorer"></a><a href="https://julianthaesler.com/lab/#personalkb"><img src="assets/lab/3-personalkb.webp" width="19.9%" alt="PersonalKB"></a><a href="https://julianthaesler.com/lab/#echolot"><img src="assets/lab/4-echolot.webp" width="19.9%" alt="Echolot"></a><a href="https://julianthaesler.com/lab/#lagerraum"><img src="assets/lab/5-lagerraum.webp" width="19.9%" alt="Lagerraum Abteil-Check"></a></p>
 
-Fujifilm X-T3, graded filmic and warm. Autumn fair, ice hockey, old-town nights. [Herbstmesse 2026](https://julianthaesler.com/photography/herbstmesse-2026/) · [EHC Basel](https://julianthaesler.com/photography/ehc-basel/)
+- **[Orion, with Hermes](https://julianthaesler.com/lab/#orion)**: my homelab, one Linux workstation that runs my AI agent
+- **[Orion Explorer](https://julianthaesler.com/lab/#explorer)**: replays how data moves through the homelab, hop by hop
+- **[PersonalKB](https://julianthaesler.com/lab/#personalkb)**: a self-hosted knowledge base whose answers point to the passage they rest on ([docs](https://akosithaesler.github.io/PersonalKB/))
+- **[Echolot](https://julianthaesler.com/lab/#echolot)**: one topic followed across German news outlets and social media, written up as briefings whose claims cite their sources
+- **[PA2 thesis](https://julianthaesler.com/lab/#pa2)**: an audit and history-log store for a multi-tenant platform on PostgreSQL
+- **[Lagerraum Abteil-Check](https://julianthaesler.com/lab/#lagerraum)**: a prototype that checks whether a household fits into a storage box ([site](https://akosithaesler.github.io/SoftwareEngineering/), [code](https://github.com/AkoSiThaesler/SoftwareEngineering))
 
-<img alt="/01 SELECTED WORK" src="assets/bar-01.svg" width="100%">
+[The board](https://julianthaesler.com/projects/) lists all 15 projects: what I'm building, what's next and what's parked.
 
-<table>
-<tr>
-<td><a href="https://akosithaesler.github.io/PersonalKB/"><img alt="PersonalKB card" src="assets/card-personalkb.svg"></a></td>
-<td><a href="https://julianthaesler.com/lab/#echolot"><img alt="Echolot card" src="assets/card-echolot.svg"></a></td>
-</tr>
-<tr>
-<td colspan="2"><a href="https://julianthaesler.com/lab/"><img alt="Orion homelab card" src="assets/card-orion.svg"></a></td>
-</tr>
-<tr>
-<td colspan="2"><a href="https://akosithaesler.github.io/SoftwareEngineering/"><img alt="SoftwareEngineering card" src="assets/card-softwareengineering.svg"></a></td>
-</tr>
-</table>
+I work with C#, .NET and EF Core, TypeScript and React, SQL Server, PostgreSQL, MongoDB and Elasticsearch, Docker and Kubernetes.
 
-<img alt="/02 STACK" src="assets/bar-02.svg" width="100%">
-
-<img alt="Stack: C#, .NET, EF Core, TypeScript, React, SQL Server, PostgreSQL, MongoDB, Elasticsearch, Docker, Kubernetes" src="assets/stack.svg" width="100%">
-
-<img alt="/03 ELSEWHERE" src="assets/bar-03.svg" width="100%">
-
-<a href="https://julianthaesler.com"><img alt="julianthaesler.com" src="assets/btn-site.svg" height="40"></a> <a href="https://www.linkedin.com/in/julian-thaesler-12b1a7297"><img alt="LinkedIn" src="assets/btn-linkedin.svg" height="40"></a> <a href="https://www.instagram.com/akosithaesler"><img alt="Instagram @akosithaesler" src="assets/btn-instagram.svg" height="40"></a>
+More on [julianthaesler.com](https://julianthaesler.com), [Instagram](https://www.instagram.com/akosithaesler) and [LinkedIn](https://www.linkedin.com/in/julian-thaesler-12b1a7297).
